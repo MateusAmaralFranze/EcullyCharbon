@@ -11,7 +11,7 @@ type GalleryImage = {
 
 const rowA: GalleryImage[] = [
   { src: "/images/ambiente.webp", alt: "Salão do Ecully Charbon" },
-  { src: "/images/foto-01.webp", alt: "Prato servido no Charbon" },
+  { src: "/images/foto-galeria-01.webp", alt: "Hambúrguer na grelha com chamas" },
   { src: "/images/foto-04.webp", alt: "Hambúrguer finalizado na brasa" },
   { src: "/images/foto-06.webp", alt: "Detalhe do preparo na cozinha" },
 ];
