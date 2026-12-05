@@ -56,7 +56,6 @@ function GalleryRow({
               sizes="(max-width: 768px) 290px, 430px"
               className="object-cover transition-transform duration-[1.1s] ease-out group-hover:scale-105"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-carvao/35 to-transparent opacity-60" />
             <figcaption className="absolute bottom-4 left-4 text-[0.55rem] uppercase tracking-[0.24em] text-creme/0 transition-colors duration-300 group-hover:text-creme/70">
               Ecully Charbon
             </figcaption>
