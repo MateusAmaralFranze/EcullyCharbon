@@ -29,8 +29,8 @@ const panels = [
     title: "Mibrasa",
     kicker: "O forno espanhol",
     text: "Mais econômico e ecológico, o forno Mibrasa assa os hambúrgueres por igual e leva à mesa o sabor que só o carvão entrega.",
-    image: "/images/ambiente.webp",
-    alt: "Ambiente do restaurante com o forno a carvão",
+    image: "/images/mibrasa.webp",
+    alt: "Forno Mibrasa a carvão em operação",
   },
 ];
 

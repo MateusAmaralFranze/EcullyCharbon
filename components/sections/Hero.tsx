@@ -90,8 +90,8 @@ export function Hero() {
         className="absolute inset-[-8%] scale-[1.02] will-change-transform"
       >
         <Image
-          src="/images/ambiente.webp"
-          alt="Ambiente do Ecully Charbon, em Perdizes"
+          src="/images/hero-fundo.webp"
+          alt="Hambúrgueres grelhados na brasa com fogo de carvão"
           fill
           priority
           sizes="100vw"
